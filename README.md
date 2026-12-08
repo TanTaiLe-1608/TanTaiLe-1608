@@ -4,5 +4,5 @@ Sinh viên nhóm ngành Máy Tính & Công nghệ Thông tin, yêu thích lập 
 
 - 🔭 **Hiện tại:** Đang xây dựng các dự án cá nhân và rèn luyện cấu trúc dữ liệu, giải thuật, lập trình hướng đối tượng.
 - 🛠️ **Công nghệ & Ngôn ngữ:** C++, Python, Git
-- 📫 **Liên hệ:** [ltt1682007@gmail.com]
+- 📫 **Liên hệ:** [ltt1682007@gmail.com](mailto:ltt1682007@gmail.com)
 
