@@ -6,4 +6,3 @@ Sinh viên nhóm ngành Máy Tính & Công nghệ Thông tin, yêu thích lập 
 - 🛠️ **Công nghệ & Ngôn ngữ:** C++, Python, Git
 - 📫 **Liên hệ:** [ltt1682007@gmail.com]
 
-### Dự án nổi bật
